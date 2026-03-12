@@ -1,0 +1,186 @@
+
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bootstrap Carousel</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+
+  <!-- Indicators -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+  </div>
+
+  <!-- Slides -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="static/imgs/python.png" class="d-block w-100" alt="Slide 1" width="100" height="100">
+    </div>
+
+    <div class="carousel-item">
+      <img src="static/imgs/android.png" class="d-block w-100" alt="Slide 2" width="100" height="100">
+    </div>
+
+    <div class="carousel-item">
+      <img src="static/imgs/android2.png" class="d-block w-100" alt="Slide 3" width="100" height="100">
+    </div>
+  </div>
+
+  <!-- Previous Button -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <!-- Next Button -->
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+    <div id="carouselId" class="container carousel slide mt-2 py-3" data-bs-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-bs-target="#carouselId" data-bs-slide-to="0" class="active" aria-current="true" aria-label="First slide"></li>
+            <li data-bs-target="#carouselId" data-bs-slide-to="1" aria-label="Second slide"></li>
+            <li data-bs-target="#carouselId" data-bs-slide-to="2" aria-label="Third slide"></li>
+            <li data-bs-target="#carouselId" data-bs-slide-to="3" aria-label="Fourth slide"></li>
+            <li data-bs-target="#carouselId" data-bs-slide-to="4" aria-label="Fifth slide"></li>
+            <li data-bs-target="#carouselId" data-bs-slide-to="5" aria-label="Sixth slide"></li>
+        </ol>
+        <div class="carousel-inner" role="listbox">
+            
+            <div class="carousel-item active">
+                <img src="images/sliders/slide_5.jpg" class="w-100 d-block img-carousel"
+                     alt="eMobilis Technology Training Institute - Kenya's Leading Software Development School">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="text-white fw-bold">Kenya's Leading Software Development School</h5>
+                    <p class="text-white">Transform Your Career in Tech</p>
+                </div>
+            </div>
+
+            
+            <div class="carousel-item">
+                <div class="carousel-video-container position-relative">
+                    <video class="w-100 d-block img-carousel" autoplay muted loop playsinline>
+                        <source src="videos/lecture.mp4" type="video/mp4">
+                        <source src="videos/student-success-story.webm" type="video/webm">
+                        <!-- Fallback image for browsers that don't support video -->
+                        <img src="images/sliders/video-fallback-1.jpg" class="w-100 d-block img-carousel" 
+                             alt="eMobilis Student Success Stories">
+                    </video>
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5 class="text-white fw-bold">One of our Lecturers- Felix </h5>
+                        <button class="btn btn-outline-light btn-sm video-sound-toggle" data-video-target="0">
+                            <i class="fa fa-volume-off"></i> Sound
+                        </button>
+                    </div>
+                    <!-- Video Play/Pause Controls -->
+                    <div class="video-controls position-absolute" style="bottom: 80px; right: 20px;">
+                        <button class="btn btn-light btn-sm rounded-circle video-play-pause" data-video-target="0">
+                            <i class="fa fa-pause"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+          
+
+            
+                <div class="carousel-item">
+                <div class="carousel-video-container position-relative">
+                    <video class="w-100 d-block img-carousel" autoplay muted loop playsinline>
+                        <source src="videos/catherine.mp4" type="video/mp4">
+                        <source src="videos/student-success-story.webm" type="video/webm">
+                        <!-- Fallback image for browsers that don't support video -->
+                        <img src="images/sliders/video-fallback-1.jpg" class="w-100 d-block img-carousel" 
+                             alt="eMobilis Student Success Stories">
+                    </video>
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5 class="text-white fw-bold">Certified Cyber Security Lecturer - Catherine Kamau </h5>
+                        <button class="btn btn-outline-light btn-sm video-sound-toggle" data-video-target="0">
+                            <i class="fa fa-volume-off"></i> Sound
+                        </button>
+                    </div>
+                    <!-- Video Play/Pause Controls -->
+                    <div class="video-controls position-absolute" style="bottom: 80px; right: 20px;">
+                        <button class="btn btn-light btn-sm rounded-circle video-play-pause" data-video-target="0">
+                            <i class="fa fa-pause"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="carousel-item">
+                <div class="carousel-video-container position-relative">
+                    <video class="w-100 d-block img-carousel" autoplay muted loop playsinline>
+                        <source src="videos/peter.mp4" type="video/mp4">
+                        <source src="videos/student-success-story.webm" type="video/webm">
+                        <!-- Fallback image for browsers that don't support video -->
+                        <img src="images/sliders/video-fallback-1.jpg" class="w-100 d-block img-carousel" 
+                             alt="eMobilis Student Success Stories">
+                    </video>
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5 class="text-white fw-bold">Data Science Lecturer  Professional - Peter Gachuki </h5>
+                        <button class="btn btn-outline-light btn-sm video-sound-toggle" data-video-target="0">
+                            <i class="fa fa-volume-off"></i> Sound
+                        </button>
+                    </div>
+                    <!-- Video Play/Pause Controls -->
+                    <div class="video-controls position-absolute" style="bottom: 80px; right: 20px;">
+                        <button class="btn btn-light btn-sm rounded-circle video-play-pause" data-video-target="0">
+                            <i class="fa fa-pause"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+                           
+            <div class="carousel-item">
+                <div class="carousel-video-container position-relative">
+                    <video class="w-100 d-block img-carousel" autoplay muted loop playsinline>
+                        <source src="videos/elsie.mp4" type="video/mp4">
+                        <source src="videos/student-success-story.webm" type="video/webm">
+                        <!-- Fallback image for browsers that don't support video -->
+                        <img src="images/sliders/video-fallback-1.jpg" class="w-100 d-block img-carousel" 
+                             alt="eMobilis Student Success Stories">
+                    </video>
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5 class="text-white fw-bold">Cyber Security Student - Elsie </h5>
+                        <button class="btn btn-outline-light btn-sm video-sound-toggle" data-video-target="0">
+                            <i class="fa fa-volume-off"></i> Sound
+                        </button>
+                    </div>
+                    <!-- Video Play/Pause Controls -->
+                    <div class="video-controls position-absolute" style="bottom: 80px; right: 20px;">
+                        <button class="btn btn-light btn-sm rounded-circle video-play-pause" data-video-target="0">
+                            <i class="fa fa-pause"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselId" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselId" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
